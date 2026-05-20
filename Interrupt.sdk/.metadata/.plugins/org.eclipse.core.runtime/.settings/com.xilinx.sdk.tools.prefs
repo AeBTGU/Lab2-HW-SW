@@ -1,0 +1,16 @@
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.bss=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.data=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.data1=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.fixup=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.rodata=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.rodata1=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.sbss=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.sbss2=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.sdata=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.sdata2=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:.text=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:heap=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:heap-size=1024
+com.xilinx.sdk.linkgen.prefs.Interrupt\:stack=ps7_ddr_0
+com.xilinx.sdk.linkgen.prefs.Interrupt\:stack-size=1024
+eclipse.preferences.version=1

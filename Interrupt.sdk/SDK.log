@@ -1,0 +1,93 @@
+09:24:47 INFO  : Registering command handlers for SDK TCF services
+09:24:47 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+09:24:50 INFO  : XSCT server has started successfully.
+09:24:50 INFO  : Successfully done setting XSCT server connection channel  
+09:24:50 INFO  : Successfully done setting SDK workspace  
+09:24:50 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+09:41:21 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+09:41:22 INFO  : XSCT server has started successfully.
+09:41:22 INFO  : Successfully done setting XSCT server connection channel  
+09:41:25 INFO  : Successfully done setting SDK workspace  
+09:41:27 INFO  : Registering command handlers for SDK TCF services
+09:41:27 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+09:41:28 INFO  : Checking for hwspec changes in the project Interrupt_wrapper_hw_platform_0.
+09:41:28 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1779244832240,  Project:1779243844784
+09:41:28 INFO  : The hardware specification for project 'Interrupt_wrapper_hw_platform_0' is different from D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+09:41:28 INFO  : Copied contents of D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf into \Interrupt_wrapper_hw_platform_0\system.hdf.
+09:41:30 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+09:41:32 INFO  : 
+09:41:33 INFO  : Updating hardware inferred compiler options for Interrupt.
+09:41:33 INFO  : Clearing existing target manager status.
+09:41:33 INFO  : Closing and re-opening the MSS file of ther project Interrupt_bsp
+09:41:34 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+09:41:35 WARN  : Linker script will not be updated automatically. Users need to update it manually.
+09:42:49 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+09:42:50 INFO  : XSCT server has started successfully.
+09:42:50 INFO  : Successfully done setting XSCT server connection channel  
+09:42:50 INFO  : Successfully done setting SDK workspace  
+09:42:55 INFO  : Registering command handlers for SDK TCF services
+09:42:55 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+09:42:55 INFO  : Checking for hwspec changes in the project Interrupt_wrapper_hw_platform_0.
+09:48:06 INFO  : Registering command handlers for SDK TCF services
+09:48:06 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+09:48:07 INFO  : XSCT server has started successfully.
+09:48:07 INFO  : Successfully done setting XSCT server connection channel  
+09:48:07 INFO  : Successfully done setting SDK workspace  
+09:52:19 INFO  : Registering command handlers for SDK TCF services
+09:52:19 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+09:52:20 INFO  : XSCT server has started successfully.
+09:52:20 INFO  : Successfully done setting XSCT server connection channel  
+09:52:20 INFO  : Successfully done setting SDK workspace  
+09:52:20 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+09:52:20 INFO  : Checking for hwspec changes in the project Interrupt_wrapper_hw_platform_0.
+09:54:37 INFO  : Successfully generated D:\Study\HWSW\Interrupt\Interrupt.sdk\Interrupt\src\lscript.ld.
+09:54:37 INFO  : Applying linker script to all configurations of project Interrupt.
+09:54:37 INFO  : Setting rebuild state to true for all configurations of project Interrupt.
+10:37:29 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+10:37:31 INFO  : XSCT server has started successfully.
+10:37:31 INFO  : Successfully done setting XSCT server connection channel  
+10:37:34 INFO  : Successfully done setting SDK workspace  
+10:37:40 INFO  : Registering command handlers for SDK TCF services
+10:37:40 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+10:37:40 INFO  : Checking for hwspec changes in the project Interrupt_wrapper_hw_platform_0.
+10:43:25 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+10:43:27 INFO  : XSCT server has started successfully.
+10:43:27 INFO  : Successfully done setting XSCT server connection channel  
+10:43:29 INFO  : Successfully done setting SDK workspace  
+10:43:34 INFO  : Registering command handlers for SDK TCF services
+10:43:34 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+10:43:35 INFO  : Checking for hwspec changes in the project Interrupt_wrapper_hw_platform_0.
+10:59:31 INFO  : SDK has detected change in the last modified timestamps for source hardware specification file Source:1779249464711,  Project:1779244832240
+10:59:31 INFO  : Project Interrupt_wrapper_hw_platform_0's source hardware specification located at D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf is now different from the local copy.
+		 The local copy will be replaced with the source specification and your workspace will be updated.
+10:59:41 INFO  : Copied contents of D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf into \Interrupt_wrapper_hw_platform_0\system.hdf.
+10:59:43 INFO  : Synchronizing projects in the workspace with the hardware platform specification changes.
+10:59:45 INFO  : 
+10:59:46 INFO  : 
+10:59:47 INFO  : Updating hardware inferred compiler options for Interrupt.
+10:59:48 INFO  : Updating hardware inferred compiler options for VSTLG.
+10:59:48 INFO  : Clearing existing target manager status.
+10:59:48 INFO  : Closing and re-opening the MSS file of ther project Interrupt_bsp
+10:59:49 INFO  : Closing and re-opening the MSS file of ther project VSTLG_bsp
+10:59:49 INFO  : Workspace synchronized with the new hardware specification file. Cleaning dependent projects...
+10:59:51 WARN  : Linker script will not be updated automatically. Users need to update it manually.
+11:00:27 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+11:00:30 INFO  : XSCT server has started successfully.
+11:00:32 INFO  : Successfully done setting XSCT server connection channel  
+11:00:32 INFO  : Successfully done setting SDK workspace  
+11:00:37 INFO  : Registering command handlers for SDK TCF services
+11:00:37 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+11:00:37 INFO  : Checking for hwspec changes in the project Interrupt_wrapper_hw_platform_0.
+11:04:22 ERROR : Failed to call write_mss 
+Reason: ERROR: [Common 17-176] Overwrite of existing file isn't enabled.  Please specify -force to overwrite file  [D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_bsp/system.mss]
+
+11:04:36 ERROR : Failed to call write_mss 
+Reason: ERROR: [Common 17-176] Overwrite of existing file isn't enabled.  Please specify -force to overwrite file  [D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_bsp/system.mss]
+
+11:04:49 INFO  : Launching XSCT server: xsct.bat -interactive D:\Study\HWSW\Interrupt\Interrupt.sdk\temp_xsdb_launch_script.tcl
+11:04:50 INFO  : XSCT server has started successfully.
+11:04:50 INFO  : Successfully done setting XSCT server connection channel  
+11:04:50 INFO  : Successfully done setting SDK workspace  
+11:04:53 INFO  : Registering command handlers for SDK TCF services
+11:04:53 INFO  : Processing command line option -hwspec D:/Study/HWSW/Interrupt/Interrupt.sdk/Interrupt_wrapper.hdf.
+11:04:54 INFO  : Checking for hwspec changes in the project Interrupt_wrapper_hw_platform_0.
